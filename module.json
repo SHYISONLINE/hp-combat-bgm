@@ -1,0 +1,25 @@
+{
+  "id": "hp-combat-bgm",
+  "title": "HP Combat BGM（血量戰鬥配樂）",
+  "description": "戰鬥開始後，指定一個生物，依其剩餘血量比例自動切換播放不同的 BGM。",
+  "version": "1.0.0",
+  "authors": [{ "name": "SHYISONLINE" }],
+  "url": "https://github.com/SHYISONLINE/hp-combat-bgm",
+  "manifest": "https://github.com/SHYISONLINE/hp-combat-bgm/releases/latest/download/module.json",
+  "download": "https://github.com/SHYISONLINE/hp-combat-bgm/releases/latest/download/hp-combat-bgm.zip",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13.351"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system",
+        "compatibility": { "verified": "5.3.3" }
+      }
+    ]
+  },
+  "esmodules": ["scripts/main.js"],
+  "styles": ["styles/hp-combat-bgm.css"]
+}

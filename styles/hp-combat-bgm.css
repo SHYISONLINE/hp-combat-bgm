@@ -1,0 +1,7 @@
+.hcb-dialog .hcb-hint { font-size: var(--font-size-12, 12px); opacity: 0.85; }
+.hcb-dialog .hcb-rows { display: flex; flex-direction: column; gap: 4px; margin: 6px 0; }
+.hcb-dialog .hcb-row { display: flex; align-items: center; gap: 6px; }
+.hcb-dialog .hcb-row .hcb-threshold { width: 60px; flex: 0 0 60px; }
+.hcb-dialog .hcb-row .hcb-sound { flex: 1; }
+.hcb-dialog .hcb-row .hcb-remove { flex: 0 0 32px; }
+.hcb-marker { color: var(--color-warm-2, #ee9b3a); margin-left: 4px; font-size: 0.85em; }
